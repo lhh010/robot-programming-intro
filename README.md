@@ -2,6 +2,12 @@
 
 复旦大学《机器人编程导论》课程笔记，覆盖10 份 PPTX、1 份强化学习 PDF和 ROS 2 Humble 实验。整理格式参考 [NegaVoayz/HCI](https://github.com/NegaVoayz/HCI)。
 
+**[下载增补索引版（58 页，双面 29 张）](https://github.com/lhh010/robot-programming-intro/raw/refs/heads/main/robot-programming-indexed.pdf)**
+
+第 1–8 页为目录与速查，第 9–33 页为专题，第 34–40 页为精选图例。新增第 41 页补充索引、第 42–56 页考点与例题、第 57–58 页关键词索引（179 个词条）。点击关键词或页码即可跳转。
+
+[在线阅读补充考点](15-补充考点与例题.md)
+
 **[下载精简打印版（40 页，双面 20 张）](https://github.com/lhh010/robot-programming-intro/raw/refs/heads/main/robot-programming-compact.pdf)**
 
 精简版保留前 33 页索引与专题内容，最后 7 页选录图表与代码。下方课件页码表对应 408 页完整版。
